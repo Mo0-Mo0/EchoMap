@@ -11,7 +11,7 @@ def load_rules() -> dict:
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
 
-    
+
 RULES = load_rules()
 
 
@@ -27,10 +27,10 @@ def token_overlap_ratio(a: list[str], b: list[str]) -> float:
     if not a or not b:
         return 0.0
 
-    set_a = set(a)
-    set_b = set(b)
+    set_article = set(a)
+    set_comment = set(b)
 
-    return len(set_a & set_b) / len(set_a)
+    return len(set_article & set_comment) / len(set_comment)
 
 
 def fake_news_style_score(comment_text: str, rules: dict) -> float:
