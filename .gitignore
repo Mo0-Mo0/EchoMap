@@ -3,6 +3,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# py utilities
+
+list_set_test.py
+
 # C extensions
 *.so
 
